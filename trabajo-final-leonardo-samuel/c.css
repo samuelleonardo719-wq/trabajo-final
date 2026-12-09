@@ -1,0 +1,16 @@
+*{ box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', system-ui, sans-serif; }
+body { display: flex; justify-content: center; align-items: center; min-height: 100vh; background: radial-gradient(circle, #1e293b 0%, #0f172a 100%); padding: 20px; }
+.calculator { background-color: #111827; padding: 28px; border-radius: 24px; box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.7); width: 100%; max-width: 440px; border: 1px solid #1f2937; }
+.brand { text-align: center; color: #9ca3af; font-size: 1rem; font-weight: 600; letter-spacing: 2px; text-transform: uppercase; margin-bottom: 16px; opacity: 0.9; }
+.display { width: 100%; height: 100px; background-color: #030712; color: #10b981; text-align: right; border: 2px solid #1f2937; padding: 20px; font-size: 3rem; font-weight: 600; border-radius: 14px; margin-bottom: 24px; outline: none; letter-spacing: 1px; box-shadow: inset 0 2px 8px rgba(0,0,0,0.8); }
+.display::placeholder { color: #065f46; }
+.buttons { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+button { padding: 22px; font-size: 1.6rem; font-weight: 600; border: none; border-radius: 14px; cursor: pointer; background-color: #1f2937; color: #f3f4f6; transition: all 0.15s ease; box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.3); }
+button:hover { background-color: #374151; transform: translateY(-2px); }
+button:active { transform: translateY(1px); }
+button.action { background-color: #4b5563; color: #ffffff; }
+button.action:hover { background-color: #6b7280; }
+button.operator { background-color: #d97706; color: #ffffff; }
+button.operator:hover { background-color: #f59e0b; }
+button.equal { background-color: #059669; color: #ffffff; }
+button.equal:hover { background-color: #10b981; }
